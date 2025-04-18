@@ -118,7 +118,7 @@ public interface Player extends HumanEntity, Conversable, OfflinePlayer, PluginM
      * Sets the relative order that the player is shown on the in-game player
      * list.
      *
-     * @param order new player list order, must be positive
+     * @param order new player list order, must be non-negative
      */
     public void setPlayerListOrder(int order);
 
