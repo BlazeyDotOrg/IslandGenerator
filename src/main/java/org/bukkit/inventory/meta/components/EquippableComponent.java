@@ -164,4 +164,33 @@ public interface EquippableComponent extends ConfigurationSerializable {
      * @param equip whether the item will be equipped
      */
     void setEquipOnInteract(boolean equip);
+
+    /**
+     * Gets if the item will be sheared off by shears.
+     *
+     * @return whether the item can be sheared off
+     */
+    boolean isCanBeSheared();
+
+    /**
+     * Sets if the item will be sheared off by shears.
+     *
+     * @param sheared whether the item can be sheared off
+     */
+    void setCanBeSheared(boolean sheared);
+
+    /**
+     * Gets the sound to play when the item is sheared.
+     *
+     * @return the sound
+     */
+    @Nullable
+    Sound getShearingSound();
+
+    /**
+     * Sets the sound to play when the item is sheared.
+     *
+     * @param sound sound or null for current default
+     */
+    void setShearingSound(@Nullable Sound sound);
 }

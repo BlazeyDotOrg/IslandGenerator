@@ -2287,4 +2287,10 @@ public interface Player extends HumanEntity, Conversable, OfflinePlayer, PluginM
      * @return whether the player allows server listings
      */
     public boolean isAllowingServerListings();
+
+    /**
+     * Clear the player's open dialog.
+     */
+    @ApiStatus.Experimental
+    public void clearDialog();
 }

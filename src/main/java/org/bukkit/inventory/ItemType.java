@@ -814,6 +814,7 @@ public interface ItemType extends Keyed, Translatable, RegistryAware {
     ItemType.Typed<ItemMeta> BLACK_CONCRETE_POWDER = getItemType("black_concrete_powder");
     ItemType.Typed<ItemMeta> TURTLE_EGG = getItemType("turtle_egg");
     ItemType.Typed<ItemMeta> SNIFFER_EGG = getItemType("sniffer_egg");
+    ItemType.Typed<ItemMeta> DRIED_GHAST = getItemType("dried_ghast");
     ItemType.Typed<ItemMeta> DEAD_TUBE_CORAL_BLOCK = getItemType("dead_tube_coral_block");
     ItemType.Typed<ItemMeta> DEAD_BRAIN_CORAL_BLOCK = getItemType("dead_brain_coral_block");
     ItemType.Typed<ItemMeta> DEAD_BUBBLE_CORAL_BLOCK = getItemType("dead_bubble_coral_block");
@@ -1023,6 +1024,22 @@ public interface ItemType extends Keyed, Translatable, RegistryAware {
     ItemType.Typed<ItemMeta> RAIL = getItemType("rail");
     ItemType.Typed<ItemMeta> ACTIVATOR_RAIL = getItemType("activator_rail");
     ItemType.Typed<ItemMeta> SADDLE = getItemType("saddle");
+    ItemType.Typed<ItemMeta> WHITE_HARNESS = getItemType("white_harness");
+    ItemType.Typed<ItemMeta> ORANGE_HARNESS = getItemType("orange_harness");
+    ItemType.Typed<ItemMeta> MAGENTA_HARNESS = getItemType("magenta_harness");
+    ItemType.Typed<ItemMeta> LIGHT_BLUE_HARNESS = getItemType("light_blue_harness");
+    ItemType.Typed<ItemMeta> YELLOW_HARNESS = getItemType("yellow_harness");
+    ItemType.Typed<ItemMeta> LIME_HARNESS = getItemType("lime_harness");
+    ItemType.Typed<ItemMeta> PINK_HARNESS = getItemType("pink_harness");
+    ItemType.Typed<ItemMeta> GRAY_HARNESS = getItemType("gray_harness");
+    ItemType.Typed<ItemMeta> LIGHT_GRAY_HARNESS = getItemType("light_gray_harness");
+    ItemType.Typed<ItemMeta> CYAN_HARNESS = getItemType("cyan_harness");
+    ItemType.Typed<ItemMeta> PURPLE_HARNESS = getItemType("purple_harness");
+    ItemType.Typed<ItemMeta> BLUE_HARNESS = getItemType("blue_harness");
+    ItemType.Typed<ItemMeta> BROWN_HARNESS = getItemType("brown_harness");
+    ItemType.Typed<ItemMeta> GREEN_HARNESS = getItemType("green_harness");
+    ItemType.Typed<ItemMeta> RED_HARNESS = getItemType("red_harness");
+    ItemType.Typed<ItemMeta> BLACK_HARNESS = getItemType("black_harness");
     ItemType.Typed<ItemMeta> MINECART = getItemType("minecart");
     ItemType.Typed<ItemMeta> CHEST_MINECART = getItemType("chest_minecart");
     ItemType.Typed<ItemMeta> FURNACE_MINECART = getItemType("furnace_minecart");
@@ -1635,6 +1652,10 @@ public interface ItemType extends Keyed, Translatable, RegistryAware {
     /**
      * ItemMeta: {@link SpawnEggMeta}
      */
+    ItemType.Typed<SpawnEggMeta> HAPPY_GHAST_SPAWN_EGG = getItemType("happy_ghast_spawn_egg");
+    /**
+     * ItemMeta: {@link SpawnEggMeta}
+     */
     ItemType.Typed<SpawnEggMeta> GLOW_SQUID_SPAWN_EGG = getItemType("glow_squid_spawn_egg");
     /**
      * ItemMeta: {@link SpawnEggMeta}
@@ -2051,6 +2072,7 @@ public interface ItemType extends Keyed, Translatable, RegistryAware {
     ItemType.Typed<ItemMeta> MUSIC_DISC_5 = getItemType("music_disc_5");
     ItemType.Typed<ItemMeta> MUSIC_DISC_PIGSTEP = getItemType("music_disc_pigstep");
     ItemType.Typed<ItemMeta> MUSIC_DISC_PRECIPICE = getItemType("music_disc_precipice");
+    ItemType.Typed<ItemMeta> MUSIC_DISC_TEARS = getItemType("music_disc_tears");
     ItemType.Typed<ItemMeta> DISC_FRAGMENT_5 = getItemType("disc_fragment_5");
     ItemType.Typed<ItemMeta> TRIDENT = getItemType("trident");
     ItemType.Typed<ItemMeta> NAUTILUS_SHELL = getItemType("nautilus_shell");

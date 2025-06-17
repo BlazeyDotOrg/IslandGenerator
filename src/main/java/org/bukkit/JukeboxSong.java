@@ -29,6 +29,7 @@ public interface JukeboxSong extends Keyed, Translatable, RegistryAware {
     public static final JukeboxSong PRECIPICE = get("precipice");
     public static final JukeboxSong CREATOR = get("creator");
     public static final JukeboxSong CREATOR_MUSIC_BOX = get("creator_music_box");
+    public static final JukeboxSong TEARS = get("tears");
 
     @NotNull
     private static JukeboxSong get(@NotNull String key) {

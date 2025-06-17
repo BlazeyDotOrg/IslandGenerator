@@ -332,6 +332,7 @@ public enum EntityType implements Keyed, Translatable, RegistryAware {
     SPRUCE_BOAT("spruce_boat", SpruceBoat.class, -1),
     SPRUCE_CHEST_BOAT("spruce_chest_boat", SpruceChestBoat.class, -1),
     CREAKING("creaking", Creaking.class, -1),
+    HAPPY_GHAST("happy_ghast", HappyGhast.class, -1),
     /**
      * A fishing line and bobber.
      */

@@ -52,6 +52,7 @@ import org.bukkit.block.data.type.DaylightDetector;
 import org.bukkit.block.data.type.DecoratedPot;
 import org.bukkit.block.data.type.Dispenser;
 import org.bukkit.block.data.type.Door;
+import org.bukkit.block.data.type.DriedGhast;
 import org.bukkit.block.data.type.Dripleaf;
 import org.bukkit.block.data.type.EndPortalFrame;
 import org.bukkit.block.data.type.EnderChest;
@@ -2233,6 +2234,10 @@ public interface BlockType extends Keyed, Translatable, RegistryAware {
      * BlockData: {@link Hatchable}
      */
     BlockType.Typed<Hatchable> SNIFFER_EGG = getBlockType("sniffer_egg");
+    /**
+     * BlockData: {@link DriedGhast}
+     */
+    BlockType.Typed<DriedGhast> DRIED_GHAST = getBlockType("dried_ghast");
     BlockType.Typed<BlockData> DEAD_TUBE_CORAL_BLOCK = getBlockType("dead_tube_coral_block");
     BlockType.Typed<BlockData> DEAD_BRAIN_CORAL_BLOCK = getBlockType("dead_brain_coral_block");
     BlockType.Typed<BlockData> DEAD_BUBBLE_CORAL_BLOCK = getBlockType("dead_bubble_coral_block");

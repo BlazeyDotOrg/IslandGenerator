@@ -229,6 +229,10 @@ public final class GameRule<T> {
      * Whether TNT explodes.
      */
     public static final GameRule<Boolean> TNT_EXPLODES = new GameRule<>("tntExplodes", Boolean.class);
+    /**
+     * Whether the locator bar is enabled.
+     */
+    public static final GameRule<Boolean> LOCATOR_BAR = new GameRule<>("locatorBar", Boolean.class);
 
     // Numerical rules
     /**

@@ -58,6 +58,7 @@ import org.bukkit.block.data.type.DaylightDetector;
 import org.bukkit.block.data.type.DecoratedPot;
 import org.bukkit.block.data.type.Dispenser;
 import org.bukkit.block.data.type.Door;
+import org.bukkit.block.data.type.DriedGhast;
 import org.bukkit.block.data.type.Dripleaf;
 import org.bukkit.block.data.type.EndPortalFrame;
 import org.bukkit.block.data.type.EnderChest;
@@ -1692,6 +1693,10 @@ public enum Material implements Keyed, Translatable, RegistryAware {
      * BlockData: {@link Hatchable}
      */
     SNIFFER_EGG(12980, Hatchable.class),
+    /**
+     * BlockData: {@link DriedGhast}
+     */
+    DRIED_GHAST(6424, DriedGhast.class),
     DEAD_TUBE_CORAL_BLOCK(28350),
     DEAD_BRAIN_CORAL_BLOCK(12979),
     DEAD_BUBBLE_CORAL_BLOCK(28220),
@@ -2372,6 +2377,22 @@ public enum Material implements Keyed, Translatable, RegistryAware {
      */
     ACTIVATOR_RAIL(5834, RedstoneRail.class),
     SADDLE(30206, 1),
+    WHITE_HARNESS(16194, 1),
+    ORANGE_HARNESS(29145, 1),
+    MAGENTA_HARNESS(28316, 1),
+    LIGHT_BLUE_HARNESS(10514, 1),
+    YELLOW_HARNESS(21404, 1),
+    LIME_HARNESS(16572, 1),
+    PINK_HARNESS(19439, 1),
+    GRAY_HARNESS(18078, 1),
+    LIGHT_GRAY_HARNESS(6733, 1),
+    CYAN_HARNESS(4109, 1),
+    PURPLE_HARNESS(14314, 1),
+    BLUE_HARNESS(15650, 1),
+    BROWN_HARNESS(8213, 1),
+    GREEN_HARNESS(18400, 1),
+    RED_HARNESS(30368, 1),
+    BLACK_HARNESS(18915, 1),
     MINECART(14352, 1),
     CHEST_MINECART(4497, 1),
     FURNACE_MINECART(14196, 1),
@@ -2809,6 +2830,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     FOX_SPAWN_EGG(22376),
     FROG_SPAWN_EGG(26682),
     GHAST_SPAWN_EGG(9970),
+    HAPPY_GHAST_SPAWN_EGG(6330),
     GLOW_SQUID_SPAWN_EGG(31578),
     GOAT_SPAWN_EGG(30639),
     GUARDIAN_SPAWN_EGG(20113),
@@ -2959,7 +2981,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     /**
      * BlockData: {@link Rotatable}
      */
-    PINK_BANNER(19439, 16, Rotatable.class),
+    PINK_BANNER(14302, 16, Rotatable.class),
     /**
      * BlockData: {@link Rotatable}
      */
@@ -3034,6 +3056,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     MUSIC_DISC_5(9212, 1),
     MUSIC_DISC_PIGSTEP(21323, 1),
     MUSIC_DISC_PRECIPICE(28677, 1),
+    MUSIC_DISC_TEARS(27850, 1),
     DISC_FRAGMENT_5(29729),
     TRIDENT(7534, 1, 250),
     NAUTILUS_SHELL(19989),
@@ -5539,26 +5562,42 @@ public enum Material implements Keyed, Translatable, RegistryAware {
             case SHIELD:
                 return EquipmentSlot.OFF_HAND;
             case BLACK_CARPET:
+            case BLACK_HARNESS:
             case BLUE_CARPET:
+            case BLUE_HARNESS:
             case BROWN_CARPET:
+            case BROWN_HARNESS:
             case CYAN_CARPET:
+            case CYAN_HARNESS:
             case DIAMOND_HORSE_ARMOR:
             case GOLDEN_HORSE_ARMOR:
             case GRAY_CARPET:
+            case GRAY_HARNESS:
             case GREEN_CARPET:
+            case GREEN_HARNESS:
             case IRON_HORSE_ARMOR:
             case LEATHER_HORSE_ARMOR:
             case LIGHT_BLUE_CARPET:
+            case LIGHT_BLUE_HARNESS:
             case LIGHT_GRAY_CARPET:
+            case LIGHT_GRAY_HARNESS:
             case LIME_CARPET:
+            case LIME_HARNESS:
             case MAGENTA_CARPET:
+            case MAGENTA_HARNESS:
             case ORANGE_CARPET:
+            case ORANGE_HARNESS:
             case PINK_CARPET:
+            case PINK_HARNESS:
             case PURPLE_CARPET:
+            case PURPLE_HARNESS:
             case RED_CARPET:
+            case RED_HARNESS:
             case WHITE_CARPET:
+            case WHITE_HARNESS:
             case WOLF_ARMOR:
             case YELLOW_CARPET:
+            case YELLOW_HARNESS:
                 return EquipmentSlot.BODY;
             case SADDLE:
                 return EquipmentSlot.SADDLE;
