@@ -144,4 +144,20 @@ public interface Minecart extends Vehicle {
      * @return the current block offset for this minecart.
      */
     public int getDisplayBlockOffset();
+
+    /**
+     * Sets the multiplier of the minecart's acceleration while on powered
+     * rails.
+     *
+     * @param multiplier a value of 1.0 is the default acceleration
+     */
+    public void setPoweredRailAccelerationMultiplier(double multiplier);
+
+    /**
+     * Gets the multiplier of the minecart's acceleration while on powered
+     * rails.
+     *
+     * @return acceleration multiplier
+     */
+    public double getPoweredRailAccelerationMultiplier();
 }
