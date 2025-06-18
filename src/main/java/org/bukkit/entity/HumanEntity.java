@@ -15,6 +15,7 @@ import org.bukkit.inventory.MenuType;
 import org.bukkit.inventory.Merchant;
 import org.bukkit.inventory.PlayerInventory;
 import org.bukkit.inventory.meta.FireworkMeta;
+import org.bukkit.inventory.meta.components.UseCooldownComponent;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -266,6 +267,7 @@ public interface HumanEntity extends LivingEntity, AnimalTamer, InventoryHolder 
      * @param material the material to set the cooldown for
      * @param ticks the amount of ticks to set or 0 to remove
      * @throws IllegalArgumentException if the material is not an item
+     * @see org.bukkit.inventory.meta.components.UseCooldownComponent
      */
     public void setCooldown(@NotNull Material material, int ticks);
 
@@ -292,11 +294,18 @@ public interface HumanEntity extends LivingEntity, AnimalTamer, InventoryHolder 
      * Cooldowns are used by the server for items such as ender pearls and
      * shields to prevent them from being used repeatedly.
      * <p>
+     * If a {@link UseCooldownComponent} is present then the cooldown is applied
+     * to all items with the same
+     * {@link UseCooldownComponent#getCooldownGroup()} for the current
+     * HumanEntity, otherwise the cooldown is applied to all items with the same
+     * {@link Material}.
+     * <p>
      * Note that cooldowns will not by themselves stop an item from being used
      * for attacking.
      *
      * @param item the item to set the cooldown for
      * @param ticks the amount of ticks to set or 0 to remove
+     * @see UseCooldownComponent
      */
     public void setCooldown(@NotNull ItemStack item, int ticks);
 
