@@ -3044,6 +3044,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     MUSIC_DISC_CREATOR(20345, 1),
     MUSIC_DISC_CREATOR_MUSIC_BOX(7202, 1),
     MUSIC_DISC_FAR(31742, 1),
+    MUSIC_DISC_LAVA_CHICKEN(9662, 1),
     MUSIC_DISC_MALL(11517, 1),
     MUSIC_DISC_MELLOHI(26117, 1),
     MUSIC_DISC_STAL(14989, 1),

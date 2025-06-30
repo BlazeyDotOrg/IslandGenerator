@@ -2060,6 +2060,7 @@ public interface ItemType extends Keyed, Translatable, RegistryAware {
     ItemType.Typed<ItemMeta> MUSIC_DISC_CREATOR = getItemType("music_disc_creator");
     ItemType.Typed<ItemMeta> MUSIC_DISC_CREATOR_MUSIC_BOX = getItemType("music_disc_creator_music_box");
     ItemType.Typed<ItemMeta> MUSIC_DISC_FAR = getItemType("music_disc_far");
+    ItemType.Typed<ItemMeta> MUSIC_DISC_LAVA_CHICKEN = getItemType("music_disc_lava_chicken");
     ItemType.Typed<ItemMeta> MUSIC_DISC_MALL = getItemType("music_disc_mall");
     ItemType.Typed<ItemMeta> MUSIC_DISC_MELLOHI = getItemType("music_disc_mellohi");
     ItemType.Typed<ItemMeta> MUSIC_DISC_STAL = getItemType("music_disc_stal");

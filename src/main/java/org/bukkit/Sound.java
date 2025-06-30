@@ -1697,6 +1697,7 @@ public interface Sound extends OldEnum<Sound>, Keyed, RegistryAware {
     Sound MUSIC_DISC_CREATOR = getSound("music_disc.creator");
     Sound MUSIC_DISC_CREATOR_MUSIC_BOX = getSound("music_disc.creator_music_box");
     Sound MUSIC_DISC_FAR = getSound("music_disc.far");
+    Sound MUSIC_DISC_LAVA_CHICKEN = getSound("music_disc.lava_chicken");
     Sound MUSIC_DISC_MALL = getSound("music_disc.mall");
     Sound MUSIC_DISC_MELLOHI = getSound("music_disc.mellohi");
     Sound MUSIC_DISC_OTHERSIDE = getSound("music_disc.otherside");
