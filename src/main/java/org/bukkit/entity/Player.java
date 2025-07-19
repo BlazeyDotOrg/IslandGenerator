@@ -2293,4 +2293,14 @@ public interface Player extends HumanEntity, Conversable, OfflinePlayer, PluginM
      */
     @ApiStatus.Experimental
     public void clearDialog();
+
+    /**
+     * Show a dialog to the player.
+     *
+     * @param dialog the dialog to show
+     * @throws IllegalArgumentException if the dialog does not exist on the
+     * server
+     */
+    @ApiStatus.Experimental
+    public void showDialog(@NotNull NamespacedKey dialog);
 }
