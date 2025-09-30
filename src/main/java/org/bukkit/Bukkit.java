@@ -314,6 +314,17 @@ public final class Bukkit {
     }
 
     /**
+     * Gets the code of conducts enabled on the server. The returned map is a
+     * map of string language codes (eg, en_us) to codes of conducts.
+     *
+     * @return the codes of conduct or empty if none
+     */
+    @NotNull
+    public static Map<String, String> getCodeOfConducts() {
+        return server.getCodeOfConducts();
+    }
+
+    /**
      * Gets the server resource pack uri, or empty string if not specified.
      *
      * @return the server resource pack uri, otherwise empty string

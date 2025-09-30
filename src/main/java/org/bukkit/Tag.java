@@ -83,6 +83,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<Material> WOODEN_PRESSURE_PLATES = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("wooden_pressure_plates"), Material.class);
     /**
+     * Vanilla block tag representing all wooden shelves.
+     */
+    Tag<Material> WOODEN_SHELVES = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("wooden_shelves"), Material.class);
+    /**
      * Vanilla block tag representing all stone pressure plates.
      */
     Tag<Material> STONE_PRESSURE_PLATES = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("stone_pressure_plates"), Material.class);
@@ -420,6 +424,34 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<Material> SHULKER_BOXES = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("shulker_boxes"), Material.class);
     /**
+     * Vanilla block tag representing all copper chests.
+     */
+    Tag<Material> COPPER_CHESTS = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("copper_chests"), Material.class);
+    /**
+     * Vanilla block tag representing all lightning rods.
+     */
+    Tag<Material> LIGHTNING_RODS = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("lightning_rods"), Material.class);
+    /**
+     * Vanilla block tag representing all copper.
+     */
+    Tag<Material> COPPER = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("copper"), Material.class);
+    /**
+     * Vanilla block tag representing all metal chains.
+     */
+    Tag<Material> CHAINS = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("chains"), Material.class);
+    /**
+     * Vanilla block tag representing all copper golem statutes.
+     */
+    Tag<Material> COPPER_GOLEM_STATUES = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("copper_golem_statues"), Material.class);
+    /**
+     * Vanilla block tag representing all lanterns.
+     */
+    Tag<Material> LANTERNS = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("lanterns"), Material.class);
+    /**
+     * Vanilla block tag representing all metal bars.
+     */
+    Tag<Material> BARS = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("bars"), Material.class);
+    /**
      * Vanilla block tag representing all hoglin repellents.
      */
     Tag<Material> HOGLIN_REPELLENTS = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("hoglin_repellents"), Material.class);
@@ -621,6 +653,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla block tag representing all blocks which will not drop items with a iron tool.
      */
     Tag<Material> INCORRECT_FOR_IRON_TOOL = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("incorrect_for_iron_tool"), Material.class);
+    /**
+     * Vanilla block tag representing all blocks which will not drop items with a copper tool.
+     */
+    Tag<Material> INCORRECT_FOR_COPPER_TOOL = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("incorrect_for_copper_tool"), Material.class);
     /**
      * Vanilla block tag representing all blocks which will not drop items with a stone tool.
      */
@@ -1061,6 +1097,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<Material> ITEMS_STONE_TOOL_MATERIALS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("stone_tool_materials"), Material.class);
     /**
+     * Vanilla item tag representing all copper tool materials.
+     */
+    Tag<Material> ITEMS_COPPER_TOOL_MATERIALS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("copper_tool_materials"), Material.class);
+    /**
      * Vanilla item tag representing all iron tool materials.
      */
     Tag<Material> ITEMS_IRON_TOOL_MATERIALS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("iron_tool_materials"), Material.class);
@@ -1080,6 +1120,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla item tag representing all items which repair leather armor.
      */
     Tag<Material> ITEMS_REPAIRS_LEATHER_ARMOR = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("repairs_leather_armor"), Material.class);
+    /**
+     * Vanilla item tag representing all items which repair copper armor.
+     */
+    Tag<Material> ITEMS_REPAIRS_COPPER_ARMOR = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("repairs_copper_armor"), Material.class);
     /**
      * Vanilla item tag representing all items which repair chain armor.
      */
@@ -1242,6 +1286,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla item tag representing all wither skeleton disliked weapons.
      */
     Tag<Material> ITEMS_WITHER_SKELETON_DISLIKED_WEAPONS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("wither_skeleton_disliked_weapons"), Material.class);
+    /**
+     * Vanilla item tag representing all items which can be sheared off from a copper golem.
+     */
+    Tag<Material> ITEMS_SHEARABLE_FROM_COPPER_GOLEM = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("shearable_from_copper_golem"), Material.class);
     /**
      * Vanilla item tag representing all enchantable foot armor.
      */
@@ -1501,6 +1549,18 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla tag representing all projectiles which can be punched back.
      */
     Tag<EntityType> ENTITY_TYPES_CAN_WEAR_HORSE_ARMOR = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("can_wear_horse_armor"), EntityType.class);
+    /**
+     * Vanilla tag representing all entities which cannot be pushed onto boats.
+     */
+    Tag<EntityType> ENTITY_TYPES_CANNOT_BE_PUSHED_ONTO_BOATS = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("cannot_be_pushed_onto_boats"), EntityType.class);
+    /**
+     * Vanilla tag representing all entities which can receive gifts from iron golems.
+     */
+    Tag<EntityType> ENTITY_TYPES_ACCEPTS_IRON_GOLEM_GIFT = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("accepts_iron_golem_gift"), EntityType.class);
+    /**
+     * Vanilla tag representing all entities which iron golems may gift items to.
+     */
+    Tag<EntityType> ENTITY_TYPES_CANDIDATE_FOR_IRON_GOLEM_GIFT = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("candidate_for_iron_golem_gift"), EntityType.class);
 
     /**
      * Returns whether or not this tag has an entry for the specified item.

@@ -259,6 +259,15 @@ public interface Server extends PluginMessageRecipient {
     public ServerTickManager getServerTickManager();
 
     /**
+     * Gets the code of conducts enabled on the server. The returned map is a
+     * map of string language codes (eg, en_us) to codes of conducts.
+     *
+     * @return the codes of conduct or empty if none
+     */
+    @NotNull
+    public Map<String, String> getCodeOfConducts();
+
+    /**
      * Gets the resource pack configured to be sent to clients by the server.
      *
      * @return the resource pack

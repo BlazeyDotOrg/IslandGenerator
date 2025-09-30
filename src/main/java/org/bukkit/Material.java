@@ -51,6 +51,7 @@ import org.bukkit.block.data.type.Cocoa;
 import org.bukkit.block.data.type.CommandBlock;
 import org.bukkit.block.data.type.Comparator;
 import org.bukkit.block.data.type.CopperBulb;
+import org.bukkit.block.data.type.CopperGolemStatue;
 import org.bukkit.block.data.type.CoralWallFan;
 import org.bukkit.block.data.type.Crafter;
 import org.bukkit.block.data.type.CreakingHeart;
@@ -104,6 +105,7 @@ import org.bukkit.block.data.type.SculkSensor;
 import org.bukkit.block.data.type.SculkShrieker;
 import org.bukkit.block.data.type.SculkVein;
 import org.bukkit.block.data.type.SeaPickle;
+import org.bukkit.block.data.type.Shelf;
 import org.bukkit.block.data.type.Sign;
 import org.bukkit.block.data.type.Skull;
 import org.bukkit.block.data.type.Slab;
@@ -884,6 +886,54 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     SMOOTH_SANDSTONE(30039),
     SMOOTH_STONE(21910),
     BRICKS(14165),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    ACACIA_SHELF(19769, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    BAMBOO_SHELF(21454, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    BIRCH_SHELF(28060, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    CHERRY_SHELF(20011, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    CRIMSON_SHELF(24897, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    DARK_OAK_SHELF(25315, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    JUNGLE_SHELF(21925, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    MANGROVE_SHELF(11590, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    OAK_SHELF(24518, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    PALE_OAK_SHELF(18125, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    SPRUCE_SHELF(30849, Shelf.class),
+    /**
+     * BlockData: {@link Shelf}
+     */
+    WARPED_SHELF(29418, Shelf.class),
     BOOKSHELF(10069),
     /**
      * BlockData: {@link ChiseledBookshelf}
@@ -1029,6 +1079,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     POLISHED_BASALT(11659, Orientable.class),
     SMOOTH_BASALT(13617),
     SOUL_TORCH(14292),
+    COPPER_TORCH(31502),
     GLOWSTONE(32713),
     INFESTED_STONE(18440),
     INFESTED_COBBLESTONE(4348),
@@ -1069,9 +1120,73 @@ public enum Material implements Keyed, Translatable, RegistryAware {
      */
     IRON_BARS(9378, Fence.class),
     /**
+     * BlockData: {@link Fence}
+     */
+    COPPER_BARS(12028, Fence.class),
+    /**
+     * BlockData: {@link Fence}
+     */
+    EXPOSED_COPPER_BARS(12265, Fence.class),
+    /**
+     * BlockData: {@link Fence}
+     */
+    WEATHERED_COPPER_BARS(6386, Fence.class),
+    /**
+     * BlockData: {@link Fence}
+     */
+    OXIDIZED_COPPER_BARS(32395, Fence.class),
+    /**
+     * BlockData: {@link Fence}
+     */
+    WAXED_COPPER_BARS(26850, Fence.class),
+    /**
+     * BlockData: {@link Fence}
+     */
+    WAXED_EXPOSED_COPPER_BARS(20181, Fence.class),
+    /**
+     * BlockData: {@link Fence}
+     */
+    WAXED_WEATHERED_COPPER_BARS(29718, Fence.class),
+    /**
+     * BlockData: {@link Fence}
+     */
+    WAXED_OXIDIZED_COPPER_BARS(11648, Fence.class),
+    /**
      * BlockData: {@link Chain}
      */
-    CHAIN(28265, Chain.class),
+    IRON_CHAIN(28265, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    COPPER_CHAIN(20569, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    EXPOSED_COPPER_CHAIN(14574, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    WEATHERED_COPPER_CHAIN(20897, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    OXIDIZED_COPPER_CHAIN(24940, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    WAXED_COPPER_CHAIN(6723, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    WAXED_EXPOSED_COPPER_CHAIN(30641, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    WAXED_WEATHERED_COPPER_CHAIN(16132, Chain.class),
+    /**
+     * BlockData: {@link Chain}
+     */
+    WAXED_OXIDIZED_COPPER_CHAIN(28540, Chain.class),
     /**
      * BlockData: {@link Fence}
      */
@@ -1993,6 +2108,34 @@ public enum Material implements Keyed, Translatable, RegistryAware {
      */
     LIGHTNING_ROD(30770, LightningRod.class),
     /**
+     * BlockData: {@link LightningRod}
+     */
+    EXPOSED_LIGHTNING_ROD(23926, LightningRod.class),
+    /**
+     * BlockData: {@link LightningRod}
+     */
+    WEATHERED_LIGHTNING_ROD(10980, LightningRod.class),
+    /**
+     * BlockData: {@link LightningRod}
+     */
+    OXIDIZED_LIGHTNING_ROD(19667, LightningRod.class),
+    /**
+     * BlockData: {@link LightningRod}
+     */
+    WAXED_LIGHTNING_ROD(28055, LightningRod.class),
+    /**
+     * BlockData: {@link LightningRod}
+     */
+    WAXED_EXPOSED_LIGHTNING_ROD(8347, LightningRod.class),
+    /**
+     * BlockData: {@link LightningRod}
+     */
+    WAXED_WEATHERED_LIGHTNING_ROD(12535, LightningRod.class),
+    /**
+     * BlockData: {@link LightningRod}
+     */
+    WAXED_OXIDIZED_LIGHTNING_ROD(24839, LightningRod.class),
+    /**
      * BlockData: {@link DaylightDetector}
      */
     DAYLIGHT_DETECTOR(8864, DaylightDetector.class),
@@ -2464,6 +2607,11 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     WOODEN_PICKAXE(12792, 1, 59),
     WOODEN_AXE(6292, 1, 59),
     WOODEN_HOE(16043, 1, 59),
+    COPPER_SWORD(21316, 1, 190),
+    COPPER_SHOVEL(12063, 1, 190),
+    COPPER_PICKAXE(28429, 1, 190),
+    COPPER_AXE(21136, 1, 190),
+    COPPER_HOE(28483, 1, 190),
     STONE_SWORD(25084, 1, 131),
     STONE_SHOVEL(9520, 1, 131),
     STONE_PICKAXE(14611, 1, 131),
@@ -2504,6 +2652,10 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     LEATHER_CHESTPLATE(29275, 1, 80),
     LEATHER_LEGGINGS(28210, 1, 75),
     LEATHER_BOOTS(15282, 1, 65),
+    COPPER_HELMET(30897, 1, 121),
+    COPPER_CHESTPLATE(9884, 1, 176),
+    COPPER_LEGGINGS(18225, 1, 165),
+    COPPER_BOOTS(27031, 1, 143),
     CHAINMAIL_HELMET(26114, 1, 165),
     CHAINMAIL_CHESTPLATE(23602, 1, 240),
     CHAINMAIL_LEGGINGS(19087, 1, 225),
@@ -2817,6 +2969,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     CAVE_SPIDER_SPAWN_EGG(23341),
     CHICKEN_SPAWN_EGG(5462),
     COD_SPAWN_EGG(27248),
+    COPPER_GOLEM_SPAWN_EGG(7297),
     COW_SPAWN_EGG(14761),
     CREEPER_SPAWN_EGG(9653),
     DOLPHIN_SPAWN_EGG(20787),
@@ -2945,6 +3098,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     RABBIT_FOOT(13864),
     RABBIT_HIDE(12467),
     ARMOR_STAND(12852, 16),
+    COPPER_HORSE_ARMOR(19221, 1),
     IRON_HORSE_ARMOR(30108, 1),
     GOLDEN_HORSE_ARMOR(7996, 1),
     DIAMOND_HORSE_ARMOR(10321, 1),
@@ -3035,6 +3189,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
     TOTEM_OF_UNDYING(10139, 1),
     SHULKER_SHELL(27848),
     IRON_NUGGET(13715),
+    COPPER_NUGGET(13487),
     KNOWLEDGE_BOOK(12646, 1),
     DEBUG_STICK(24562, 1),
     MUSIC_DISC_13(16359, 1),
@@ -3118,6 +3273,38 @@ public enum Material implements Keyed, Translatable, RegistryAware {
      * BlockData: {@link Lantern}
      */
     SOUL_LANTERN(27778, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    COPPER_LANTERN(13477, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    EXPOSED_COPPER_LANTERN(31182, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    WEATHERED_COPPER_LANTERN(25446, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    OXIDIZED_COPPER_LANTERN(10587, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    WAXED_COPPER_LANTERN(13391, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    WAXED_EXPOSED_COPPER_LANTERN(22265, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    WAXED_WEATHERED_COPPER_LANTERN(12282, Lantern.class),
+    /**
+     * BlockData: {@link Lantern}
+     */
+    WAXED_OXIDIZED_COPPER_LANTERN(27309, Lantern.class),
     SWEET_BERRIES(19747),
     GLOW_BERRIES(11584),
     /**
@@ -3386,6 +3573,70 @@ public enum Material implements Keyed, Translatable, RegistryAware {
      */
     WAXED_OXIDIZED_COPPER_BULB(26892, CopperBulb.class),
     /**
+     * BlockData: {@link Chest}
+     */
+    COPPER_CHEST(12729, Chest.class),
+    /**
+     * BlockData: {@link Chest}
+     */
+    EXPOSED_COPPER_CHEST(11459, Chest.class),
+    /**
+     * BlockData: {@link Chest}
+     */
+    WEATHERED_COPPER_CHEST(21689, Chest.class),
+    /**
+     * BlockData: {@link Chest}
+     */
+    OXIDIZED_COPPER_CHEST(18328, Chest.class),
+    /**
+     * BlockData: {@link Chest}
+     */
+    WAXED_COPPER_CHEST(13300, Chest.class),
+    /**
+     * BlockData: {@link Chest}
+     */
+    WAXED_EXPOSED_COPPER_CHEST(13846, Chest.class),
+    /**
+     * BlockData: {@link Chest}
+     */
+    WAXED_WEATHERED_COPPER_CHEST(17952, Chest.class),
+    /**
+     * BlockData: {@link Chest}
+     */
+    WAXED_OXIDIZED_COPPER_CHEST(20550, Chest.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    COPPER_GOLEM_STATUE(10634, CopperGolemStatue.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    EXPOSED_COPPER_GOLEM_STATUE(9031, CopperGolemStatue.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    WEATHERED_COPPER_GOLEM_STATUE(5243, CopperGolemStatue.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    OXIDIZED_COPPER_GOLEM_STATUE(31172, CopperGolemStatue.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    WAXED_COPPER_GOLEM_STATUE(17708, CopperGolemStatue.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    WAXED_EXPOSED_COPPER_GOLEM_STATUE(26261, CopperGolemStatue.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    WAXED_WEATHERED_COPPER_GOLEM_STATUE(31078, CopperGolemStatue.class),
+    /**
+     * BlockData: {@link CopperGolemStatue}
+     */
+    WAXED_OXIDIZED_COPPER_GOLEM_STATUE(14944, CopperGolemStatue.class),
+    /**
      * BlockData: {@link TrialSpawner}
      */
     TRIAL_SPAWNER(19902, TrialSpawner.class),
@@ -3525,6 +3776,10 @@ public enum Material implements Keyed, Translatable, RegistryAware {
      * BlockData: {@link Directional}
      */
     SOUL_WALL_TORCH(27500, Directional.class),
+    /**
+     * BlockData: {@link Directional}
+     */
+    COPPER_WALL_TORCH(23592, Directional.class),
     /**
      * BlockData: {@link Orientable}
      */
@@ -5524,6 +5779,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
             // <editor-fold defaultstate="collapsed" desc="getEquipmentSlot">
             case CARVED_PUMPKIN:
             case CHAINMAIL_HELMET:
+            case COPPER_HELMET:
             case CREEPER_HEAD:
             case DIAMOND_HELMET:
             case DRAGON_HEAD:
@@ -5539,6 +5795,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
             case ZOMBIE_HEAD:
                 return EquipmentSlot.HEAD;
             case CHAINMAIL_CHESTPLATE:
+            case COPPER_CHESTPLATE:
             case DIAMOND_CHESTPLATE:
             case ELYTRA:
             case GOLDEN_CHESTPLATE:
@@ -5546,6 +5803,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
             case LEATHER_CHESTPLATE:
             case NETHERITE_CHESTPLATE:
                 return EquipmentSlot.CHEST;
+            case COPPER_LEGGINGS:
             case CHAINMAIL_LEGGINGS:
             case DIAMOND_LEGGINGS:
             case GOLDEN_LEGGINGS:
@@ -5553,6 +5811,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
             case LEATHER_LEGGINGS:
             case NETHERITE_LEGGINGS:
                 return EquipmentSlot.LEGS;
+            case COPPER_BOOTS:
             case CHAINMAIL_BOOTS:
             case DIAMOND_BOOTS:
             case GOLDEN_BOOTS:
@@ -5568,6 +5827,7 @@ public enum Material implements Keyed, Translatable, RegistryAware {
             case BLUE_HARNESS:
             case BROWN_CARPET:
             case BROWN_HARNESS:
+            case COPPER_HORSE_ARMOR:
             case CYAN_CARPET:
             case CYAN_HARNESS:
             case DIAMOND_HORSE_ARMOR:

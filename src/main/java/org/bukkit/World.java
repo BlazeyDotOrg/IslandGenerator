@@ -1583,7 +1583,8 @@ public interface World extends RegionAccessor, WorldInfo, PluginMessageRecipient
      * or not.
      *
      * @return true if the world's spawn area will be kept loaded into memory.
-     * @deprecated use {@link GameRule#SPAWN_CHUNK_RADIUS} for finer control
+     * @deprecated the concept of spawn chunks has been removed, use
+     * {@link #isChunkForceLoaded(int, int)} for finer control
      */
     @Deprecated(since = "1.20.5")
     public boolean getKeepSpawnInMemory();
@@ -1594,7 +1595,8 @@ public interface World extends RegionAccessor, WorldInfo, PluginMessageRecipient
      *
      * @param keepLoaded if true then the world's spawn area will be kept
      *     loaded into memory.
-     * @deprecated use {@link GameRule#SPAWN_CHUNK_RADIUS} for finer control
+     * @deprecated the concept of spawn chunks has been removed, use
+     * {@link #setChunkForceLoaded(int, int, boolean)} for finer control
      */
     @Deprecated(since = "1.20.5")
     public void setKeepSpawnInMemory(boolean keepLoaded);
