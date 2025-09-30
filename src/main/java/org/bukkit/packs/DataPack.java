@@ -72,8 +72,7 @@ public interface DataPack extends Keyed {
     public int getMaxSupportedPackFormat();
 
     /**
-     * Gets the minimum supported pack format. If the data pack does not specify a
-     * minimum supported format, {@link #getFormat()} is returned.
+     * Gets the minimum supported pack format.
      * <br>
      * Pack formats are non-standard and unrelated to the version of Minecraft. For
      * a list of known pack versions, see the
@@ -85,8 +84,7 @@ public interface DataPack extends Keyed {
     public DataPackFormat getMinSupportedFormat();
 
     /**
-     * Gets the maximum supported pack format. If the data pack does not specify a
-     * maximum supported format, {@link #getFormat()} is returned.
+     * Gets the maximum supported pack format.
      * <br>
      * Pack formats are non-standard and unrelated to the version of Minecraft. For
      * a list of known pack versions, see the
