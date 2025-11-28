@@ -63,10 +63,10 @@ public class BlockExplodeEvent extends BlockEvent implements Cancellable {
     }
 
     /**
-     * Returns the list of blocks that would have been removed or were removed
-     * from the explosion event.
+     * Returns the list of blocks that would have been affected or were affected
+     * by the explosion event.
      *
-     * @return All blown-up blocks
+     * @return All affected blocks
      */
     @NotNull
     public List<Block> blockList() {
