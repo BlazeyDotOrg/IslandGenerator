@@ -48,6 +48,7 @@ public interface DamageType extends Keyed, Translatable, RegistryAware {
     public static final DamageType MOB_ATTACK = getDamageType("mob_attack");
     public static final DamageType MOB_ATTACK_NO_AGGRO = getDamageType("mob_attack_no_aggro");
     public static final DamageType PLAYER_ATTACK = getDamageType("player_attack");
+    public static final DamageType SPEAR = getDamageType("spear");
     public static final DamageType ARROW = getDamageType("arrow");
     public static final DamageType TRIDENT = getDamageType("trident");
     public static final DamageType MOB_PROJECTILE = getDamageType("mob_projectile");

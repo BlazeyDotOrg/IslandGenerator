@@ -40,7 +40,6 @@ import org.bukkit.util.BoundingBox;
 import org.bukkit.util.RayTraceResult;
 import org.bukkit.util.StructureSearchResult;
 import org.bukkit.util.Vector;
-import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -2402,46 +2401,20 @@ public interface World extends RegionAccessor, WorldInfo, PluginMessageRecipient
      * Get an array containing the names of all the {@link GameRule}s.
      *
      * @return An array of {@link GameRule} names.
+     * @deprecated use {@link Registry#iterator()}.
      */
     @NotNull
+    @Deprecated(since = "1.21.11")
     public String[] getGameRules();
-
-    /**
-     * Gets the current state of the specified rule
-     * <p>
-     * Will return null if rule passed is null
-     *
-     * @param rule Rule to look up value of
-     * @return String value of rule
-     * @deprecated use {@link #getGameRuleValue(GameRule)} instead
-     */
-    @Deprecated(since = "1.13")
-    @Contract("null -> null; !null -> !null")
-    @Nullable
-    public String getGameRuleValue(@Nullable String rule);
-
-    /**
-     * Set the specified gamerule to specified value.
-     * <p>
-     * The rule may attempt to validate the value passed, will return true if
-     * value was set.
-     * <p>
-     * If rule is null, the function will return false.
-     *
-     * @param rule Rule to set
-     * @param value Value to set rule to
-     * @return True if rule was set
-     * @deprecated use {@link #setGameRule(GameRule, Object)} instead.
-     */
-    @Deprecated(since = "1.13")
-    public boolean setGameRuleValue(@NotNull String rule, @NotNull String value);
 
     /**
      * Checks if string is a valid game rule
      *
      * @param rule Rule to check
      * @return True if rule exists
+     * @deprecated use {@link Registry#get(NamespacedKey)} instead.
      */
+    @Deprecated(since = "1.21.11")
     public boolean isGameRule(@NotNull String rule);
 
     /**

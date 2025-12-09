@@ -497,6 +497,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<Material> EDIBLE_FOR_SHEEP = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("edible_for_sheep"), Material.class);
     /**
+     * Vanilla block tag representing all blocks which players glyidng with Elytra can pass through.
+     */
+    Tag<Material> CAN_GLIDE_THROUGH = Bukkit.getTag(REGISTRY_BLOCKS, NamespacedKey.minecraft("can_glide_through"), Material.class);
+    /**
      * Vanilla block tag representing all blocks that burn forever in the
      * overworld.
      */
@@ -957,6 +961,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<Material> ITEMS_HORSE_FOOD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("horse_food"), Material.class);
     /**
+     * Vanilla item tag representing all zombie horse food.
+     */
+    Tag<Material> ITEMS_ZOMBIE_HORSE_FOOD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("zombie_horse_food"), Material.class);
+    /**
      * Vanilla item tag representing all horse tempt items.
      */
     Tag<Material> ITEMS_HORSE_TEMPT_ITEMS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("horse_tempt_items"), Material.class);
@@ -976,6 +984,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla item tag representing all camel food.
      */
     Tag<Material> ITEMS_CAMEL_FOOD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("camel_food"), Material.class);
+    /**
+     * Vanilla item tag representing all camel husk food.
+     */
+    Tag<Material> ITEMS_CAMEL_HUSK_FOOD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("camel_husk_food"), Material.class);
     /**
      * Vanilla item tag representing all armadillo food.
      */
@@ -1048,6 +1060,18 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla item tag representing all axolotl food.
      */
     Tag<Material> ITEMS_AXOLOTL_FOOD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("axolotl_food"), Material.class);
+    /**
+     * Vanilla item tag representing all nautilus food fed from a bucket.
+     */
+    Tag<Material> ITEMS_NAUTILUS_BUCKET_FOOD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("nautilus_bucket_food"), Material.class);
+    /**
+     * Vanilla item tag representing all nautilus food.
+     */
+    Tag<Material> ITEMS_NAUTILUS_FOOD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("nautilus_food"), Material.class);
+    /**
+     * Vanilla item tag representing all items which can be used to tame nautilus.
+     */
+    Tag<Material> ITEMS_NAUTILUS_TAMING_ITEMS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("nautilus_taming_items"), Material.class);
     /**
      * Vanilla item tag representing all banner items.
      */
@@ -1234,6 +1258,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<Material> ITEMS_SHOVELS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("shovels"), Material.class);
     /**
+     * Vanilla item tag representing all spears.
+     */
+    Tag<Material> ITEMS_SPEARS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("spears"), Material.class);
+    /**
      * Vanilla item tag representing all items which break decorated pots.
      */
     Tag<Material> ITEMS_BREAKS_DECORATED_POTS = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("breaks_decorated_pots"), Material.class);
@@ -1315,9 +1343,21 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<Material> ITEMS_ENCHANTABLE_ARMOR = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("enchantable/armor"), Material.class);
     /**
-     * Vanilla item tag representing all enchantable swords.
+     * Vanilla item tag representing all enchantable melee weapons.
      */
-    Tag<Material> ITEMS_ENCHANTABLE_SWORD = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("enchantable/sword"), Material.class);
+    Tag<Material> ITEMS_ENCHANTABLE_MELEE_WEAPON = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("enchantable/melee_weapon"), Material.class);
+    /**
+     * Vanilla item tag representing all items enchantable with the sweeping enchantment.
+     */
+    Tag<Material> ITEMS_ENCHANTABLE_SWEEPING = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("enchantable/sweeping"), Material.class);
+    /**
+     * Vanilla item tag representing all enchantable swords.
+     *
+     * @deprecated use {@link #ITEMS_ENCHANTABLE_SWEEPING} or
+     * {@link #ITEMS_ENCHANTABLE_MELEE_WEAPON}
+     */
+    @Deprecated(since = "1.21.11")
+    Tag<Material> ITEMS_ENCHANTABLE_SWORD = ITEMS_ENCHANTABLE_SWEEPING;
     /**
      * Vanilla item tag representing all items enchantable with the fire aspect enchantment.
      */
@@ -1346,6 +1386,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla item tag representing all items enchantable with trident enchantments.
      */
     Tag<Material> ITEMS_ENCHANTABLE_TRIDENT = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("enchantable/trident"), Material.class);
+    /**
+     * Vanilla item tag representing all items enchantable with the lunge enchantment.
+     */
+    Tag<Material> ITEMS_ENCHANTABLE_LUNGE = Bukkit.getTag(REGISTRY_ITEMS, NamespacedKey.minecraft("enchantable/lunge"), Material.class);
     /**
      * Vanilla item tag representing all items enchantable with durability enchantments.
      */
@@ -1427,6 +1471,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla tag representing the undead.
      */
     Tag<EntityType> ENTITY_TYPES_UNDEAD = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("undead"), EntityType.class);
+    /**
+     * Vanilla tag representing entities which burn in daylight.
+     */
+    Tag<EntityType> ENTITY_TYPES_BURN_IN_DAYLIGHT = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("burn_in_daylight"), EntityType.class);
     /**
      * Vanilla tag representing entities which can live in beehives.
      */
@@ -1570,6 +1618,10 @@ public interface Tag<T extends Keyed> extends Keyed {
      */
     Tag<EntityType> ENTITY_TYPES_CAN_WEAR_HORSE_ARMOR = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("can_wear_horse_armor"), EntityType.class);
     /**
+     * Vanilla tag representing all entities which can wear nautilus armor.
+     */
+    Tag<EntityType> ENTITY_TYPES_CAN_WEAR_NAUTILUS_ARMOR = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("can_wear_nautilus_armor"), EntityType.class);
+    /**
      * Vanilla tag representing all entities which can be followed by friendly mobs.
      */
     Tag<EntityType> ENTITY_TYPES_FOLLOWABLE_FRIENDLY_MOBS = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("followable_friendly_mobs"), EntityType.class);
@@ -1585,6 +1637,14 @@ public interface Tag<T extends Keyed> extends Keyed {
      * Vanilla tag representing all entities which iron golems may gift items to.
      */
     Tag<EntityType> ENTITY_TYPES_CANDIDATE_FOR_IRON_GOLEM_GIFT = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("candidate_for_iron_golem_gift"), EntityType.class);
+    /**
+     * Vanilla tag representing all entities which nautilus are hostile to.
+     */
+    Tag<EntityType> ENTITY_TYPES_NAUTILUS_HOSTILES = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("nautilus_hostiles"), EntityType.class);
+    /**
+     * Vanilla tag representing all entities which can float in water while ridden.
+     */
+    Tag<EntityType> ENTITY_TYPES_CAN_FLOAT_WHILE_RIDDEN = Bukkit.getTag(REGISTRY_ENTITY_TYPES, NamespacedKey.minecraft("can_float_while_ridden"), EntityType.class);
 
     /**
      * Returns whether or not this tag has an entry for the specified item.

@@ -209,6 +209,11 @@ public abstract class Enchantment implements Keyed, Translatable, RegistryAware 
     public static final Enchantment WIND_BURST = getEnchantment("wind_burst");
 
     /**
+     * Lunges further forward when attacking
+     */
+    public static final Enchantment LUNGE = getEnchantment("lunge");
+
+    /**
      * Allows mending the item using experience orbs
      */
     public static final Enchantment MENDING = getEnchantment("mending");
